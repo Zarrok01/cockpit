@@ -6,10 +6,29 @@ Ton tableau de bord perso pour le PC et le téléphone : tâches, habitudes, age
 
 1. Télécharge **[CockpitSetup.exe](https://github.com/Zarrok01/cockpit/releases/latest/download/CockpitSetup.exe)**.
 2. Double-clique sur le fichier.
-   Si Windows affiche « Windows a protégé votre ordinateur », clique sur **Informations complémentaires**, puis sur **Exécuter quand même**. Ce message apparaît parce que l'installeur n'est pas signé par un éditeur payant. Ce n'est pas un virus.
-3. Laisse les cases cochées, puis clique sur **Installer**. Aucun mot de passe administrateur n'est demandé.
+3. Windows affiche sans doute une alerte bleue, « Windows a protégé votre ordinateur ». C'est normal : l'installeur n'est pas signé par un éditeur payant. Ce n'est pas un virus. Deux clics suffisent :
 
-Cockpit s'ouvre. Ensuite, tu le retrouves dans le menu Démarrer : **Mon Cockpit**.
+   **① Clique sur « Informations complémentaires »**, le lien sous le texte.
+
+   ![Alerte bleue de Windows : le lien « Informations complémentaires » est entouré](alerte-windows-1.svg)
+
+   **② Clique sur « Exécuter quand même »**, le bouton qui vient d'apparaître.
+
+   ![Même alerte : le bouton « Exécuter quand même » est entouré](alerte-windows-2.svg)
+
+4. Laisse les cases cochées, puis clique sur **Installer**. Aucun mot de passe administrateur n'est demandé.
+
+Cockpit s'ouvre. Ensuite, tu le retrouves dans le menu Démarrer : **Mon Cockpit**. À la fin de l'accueil, tu peux **importer tes tâches** (Todoist, Google Tasks, Google Keep, Microsoft To Do) ou **relier ton téléphone**.
+
+### Vérifier le fichier (facultatif)
+
+Chaque version publie l'empreinte SHA-256 de `CockpitSetup.exe` dans sa note de version. Pour comparer, ouvre PowerShell dans ton dossier Téléchargements et tape :
+
+```powershell
+Get-FileHash .\CockpitSetup.exe
+```
+
+Les deux suites de chiffres et de lettres doivent être identiques. Sinon, supprime le fichier et télécharge-le à nouveau.
 
 ## Relier ton téléphone
 
@@ -17,7 +36,15 @@ Dans Cockpit, va dans **Réglages › Synchro avec le PC › Ouvrir le guide**. 
 
 ## Mises à jour
 
-Quand une nouvelle version sort, Cockpit te prévient. Clique sur **Voir**, puis sur **Mettre à jour** : Cockpit se ferme un instant, puis se rouvre. Tes données restent.
+Cockpit se met à jour tout seul : la nouvelle version se télécharge en fond, son empreinte est vérifiée, puis elle s'installe quand tu fermes la fenêtre de Cockpit, ou au prochain démarrage du PC. Une carte « Quoi de neuf » te présente ensuite les nouveautés. Tes données restent.
+
+Tu préfères décider toi-même ? **Réglages › Version et mises à jour › Installer les mises à jour toutes seules : Non**. Cockpit te préviendra alors, et tu cliqueras sur **Mettre à jour**.
+
+## Tes données
+
+- Elles restent sur ton PC et ton téléphone, sans compte ni serveur.
+- Une sauvegarde est faite chaque jour, et chaque semaine Cockpit vérifie qu'elle se restaure bien.
+- Tu peux chiffrer les copies de sauvegarde, avec une phrase secrète et une clé de secours : **Réglages › Données › Chiffrer les copies de sauvegarde**.
 
 ## Désinstaller
 
