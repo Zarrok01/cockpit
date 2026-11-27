@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380" role="img" aria-labelledby="t d">
+  <title id="t">Étape 1 : cliquer sur « Informations complémentaires »</title>
+  <desc id="d">Schéma de l'alerte bleue de Windows. Le lien « Informations complémentaires », sous le texte, est entouré et numéroté 1.</desc>
+  <rect width="640" height="380" rx="18" fill="#eef2f7"/>
+  <rect x="40" y="30" width="560" height="320" rx="10" fill="#1c4f8c"/>
+  <text x="72" y="92" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="600" fill="#ffffff">Windows a protégé votre ordinateur</text>
+  <rect x="72" y="122" width="420" height="10" rx="5" fill="#ffffff" opacity=".55"/>
+  <rect x="72" y="142" width="370" height="10" rx="5" fill="#ffffff" opacity=".55"/>
+  <rect x="72" y="162" width="300" height="10" rx="5" fill="#ffffff" opacity=".55"/>
+  <text x="72" y="214" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#ffffff" text-decoration="underline">Informations complémentaires</text>
+  <rect x="58" y="188" width="276" height="40" rx="20" fill="none" stroke="#ffb547" stroke-width="4"/>
+  <circle cx="352" cy="208" r="17" fill="#ffb547"/>
+  <text x="352" y="215" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#1c2733">1</text>
+  <rect x="416" y="282" width="160" height="40" rx="4" fill="#ffffff" opacity=".18"/>
+  <text x="496" y="308" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#ffffff">Ne pas exécuter</text>
+</svg>
