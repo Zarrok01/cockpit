@@ -32,7 +32,11 @@ Les deux suites de chiffres et de lettres doivent être identiques. Sinon, suppr
 
 ## Relier ton téléphone
 
-Dans Cockpit, va dans **Réglages › Synchro avec le PC › Ouvrir le guide**. Le guide explique chaque étape, sur Android comme sur iPhone.
+Dans Cockpit : **Réglages › Synchro avec le PC › Relier un téléphone**. L'assistant connecte Tailscale (gratuit), rend Cockpit accessible à tes seuls appareils, puis affiche deux QR codes : le premier installe Tailscale sur le téléphone, le second relie Cockpit. Le guide (**Ouvrir le guide**) détaille chaque étape, sur Android comme sur iPhone.
+
+## Près de l'horloge
+
+Quand tu fermes sa fenêtre, Cockpit reste près de l'horloge pour la synchro du téléphone et les rappels de tes tâches. Clic droit sur son icône : **Ouvrir Cockpit**, **Panneau**, **Dock** ou **Quitter Cockpit**.
 
 ## Mises à jour
 
