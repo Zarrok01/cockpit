@@ -1,6 +1,6 @@
 # Mon Cockpit
 
-Ton tableau de bord perso pour le PC et le téléphone : tâches, habitudes, agenda, focus, notes, musique. Tes données restent chez toi, sur ton PC.
+Ton tableau de bord perso pour le PC et le téléphone : tâches, habitudes, agenda, focus, sport, notes, musique. Tes données restent chez toi, sur ton PC.
 
 ## Installer sur le PC (Windows 10 ou 11)
 
@@ -29,6 +29,14 @@ Get-FileHash .\CockpitSetup.exe
 ```
 
 Les deux suites de chiffres et de lettres doivent être identiques. Sinon, supprime le fichier et télécharge-le à nouveau.
+
+## Ce que tu y trouves
+
+- **Aujourd'hui** : tes priorités, ta journée, la météo, et deux cartes à ajouter (**Personnaliser › Ajouter**) : « Que faire maintenant ? » propose les tâches qui tiennent avant ton prochain rendez-vous, et « Mes objectifs » suit tes progrès.
+- **Sport**, en six onglets : Aperçu, Entraînement, Programme, Progrès, Bibliothèque, Journal. Tu suis ta séance série par série ; quand tu réussis toutes les séries d'un exercice, la cible monte d'une répétition par série à la séance suivante.
+- **Tâches, Agenda, Habitudes, Focus, Notes, Listes, Recettes, Musique, Résumés** : chaque écran a sa couleur.
+- **Automatisations** (Réglages), éteintes au départ : par exemple, cocher ton habitude Sport à la fin d'une séance.
+- Sur le téléphone, une barre en bas : Accueil, Tâches, Agenda, Sport et **Modules** pour tout le reste.
 
 ## Relier ton téléphone
 
