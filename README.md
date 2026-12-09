@@ -33,10 +33,26 @@ Les deux suites de chiffres et de lettres doivent être identiques. Sinon, suppr
 ## Ce que tu y trouves
 
 - **Aujourd'hui** : tes priorités, ta journée, la météo, et deux cartes à ajouter (**Personnaliser › Ajouter**) : « Que faire maintenant ? » propose les tâches qui tiennent avant ton prochain rendez-vous, et « Mes objectifs » suit tes progrès.
-- **Sport**, en six onglets : Aperçu, Entraînement, Programme, Progrès, Bibliothèque, Journal. Tu suis ta séance série par série ; quand tu réussis toutes les séries d'un exercice, la cible monte d'une répétition par série à la séance suivante.
+- **Sport**, en six onglets : Aperçu, Entraînement, Programme, Progrès, Bibliothèque, Journal. Un coach compose ta semaine et t'explique chaque changement (voir plus bas).
 - **Tâches, Agenda, Habitudes, Focus, Notes, Listes, Recettes, Musique, Résumés** : chaque écran a sa couleur.
 - **Automatisations** (Réglages), éteintes au départ : par exemple, cocher ton habitude Sport à la fin d'une séance.
 - Sur le téléphone, une barre en bas : Accueil, Tâches, Agenda, Sport et **Modules** pour tout le reste.
+
+## Le Sport
+
+**Ton coach de la semaine.** Active-le dans **Sport › Programme › Mon coach** : objectif, nombre de séances, durée, matériel. Il prépare ta routine par cycles de quelques semaines. Ensuite, il l'ajuste d'après tes séances : variante plus dure quand un exercice est acquis, séries en plus pour un muscle en retard, séance manquée déplacée, séance express quand l'agenda est plein. Chaque changement dit pourquoi, avec sa source, et se refuse d'un clic.
+
+![Ta semaine : les 7 jours, les séries prévues par muscle et ce qui change](sport-semaine.jpg)
+
+![La séance du jour et la carte du coach](sport-coach.jpg)
+
+**La séance en plein écran** sur le PC : série par série, repos en anneau, échauffement et retour au calme guidés, puis un bilan. Quand tu réussis toutes les séries d'un exercice, la cible monte d'une répétition par série la fois suivante.
+
+![Écran de départ d'une séance : les exercices, les cibles et les options](sport-seance.jpg)
+
+**Sur le téléphone**, le même coach, et la séance se pilote aussi à distance quand elle tourne sur le PC.
+
+<img src="sport-telephone.jpg" alt="Ta semaine sur le téléphone" width="320">
 
 ## Relier ton téléphone
 
